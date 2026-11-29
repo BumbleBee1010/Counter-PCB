@@ -46,5 +46,5 @@ I have also done the pricing for all the components and it totals to within the 
 | **JLCPCB Coupons** | — | — | — | **-$7.90** | — |
 | **Aliexpress coupons** | — | — | — | **-$4.00** | — |
 | **JLCPCB total** | — | — | — | (**$1.80**) | — |
-| **JLCPCB total** | — | — | — | (**$25.24**) | — |
+| **Aliexpress total** | — | — | — | (**$25.24**) | — |
 | **Total** | — | — | — | **$27.04** | — |
