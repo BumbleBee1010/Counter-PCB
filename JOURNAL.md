@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 1 | 24.2h | 8 |
+| Week 1 | Tier 1 | 24.45h | 8 |
 
 ## Contents
 
@@ -141,7 +141,7 @@ When I was snapping the pin headers I thought, you just snap the male pin header
 
 ### 2026-12-05: # Finished Soldering
 
-**2.25h**
+**2.5h**
 
 # Finished Soldering
 I soldered all the components onto the PCB, some were a little wonky so I had to rectify that. For the screen and MCU I soldered female pin headers onto the PCB then male in the through hole, so I can more easily remove the components. The screen was hard to solder because it was just floating in the air so to say, so I used some M3 screws and nuts to hold and elevate the screen in place. Some of the components are also quite close together so I  had to be careful.
