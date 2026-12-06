@@ -38,7 +38,9 @@ I have also done some basic MicroPython code which show where each GPIO pin is c
 
 ### Power
 The project is powered through the usb c port on the xiao seed esp32c6 which then in turn powers the rest of the components through its gpio and 3v3 line. Because the project only uses the MCU, a screen, an LED, the power consumption is minimal. I measured it and it was never more than 0.1 watts, but mostly below at ~0.083 watts. This is drawing 5.2 V at 0.016 A. I deem this a low power project.
-<img width="660" height="525" alt="image" src="https://github.com/user-attachments/assets/1284a264-ba4b-473d-9ae3-aa7dd1796716" />
+
+<img width="1128" height="793" alt="image" src="https://github.com/user-attachments/assets/4cd2bf71-1c6c-40ad-9826-347839a94a63" />
+
 
 
 ### BOM
