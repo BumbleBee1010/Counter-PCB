@@ -3,7 +3,6 @@
 Counter PCB is a project that sits on a custom designed PCB. The project involves a Seeed Xiao ESP32 C6 as it's powerhouse, a 1.3 inch I2C OLED sh1106 display, 4 MX switches, a 5mm round LED and a 1k resistor for it. I positioned the components, so that the screen at the top, buttons in a arrow shape and the microcontroller and LED/resistor is 'flanking' them on either side. I am going to try to put all components on pin headers to maximise their reusablility, however I know it is slightly hard to solder LEDs and resistors to pin headers, so I probably will just solder them directly onto the PCB.
 ### My Goal
 My goal for the project is for it to act a counter. The two centre MX switches adjacent to each other will be for + and -  and the right hand side MX switch will be for reset and the left hand side MX switch will be used to change the increment of addition/ subtraction. The counting and outputs will all be displayed on the screen.
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/78e27134-b328-4e57-8541-94cb9fadcfa6" />
 
 ### What is its purpose and why?
 Counter PCB will primarily be used as an electronic counter. However because it is controlled by an ESP32 C6 it could have other uses, for example playing retro games with wasd style key pad. My Counter PCB projects exists as a electronic version of those tally counters. The use of electronics also adds a certain level of smartness to the idea.
@@ -14,10 +13,13 @@ I build and soldered all the components together on to a PCB manufactured by JLC
 <img width="680" height="784" alt="image" src="https://github.com/user-attachments/assets/c6af54b5-b5c3-4eac-8ac7-44247352aca7" />
 
 ### Wiring
-My project started with learning how to use EasyEDA and PCB designing. The sh1106 OLED I2C display is connected to pin d4 and d5 which hands I2C management in the microcontroller. Each MX switch is connected to its own gpio port, and ground. the LED is connected to  resistor to make sure the power doesn't spike and the LED burn out. At first when I was wiring, I uses actual wires, however when I added more and more components it got slighlty messy so I resorted to net labels.
-As I went through the process I made some mistakes and had to do some trouble shooting. 
+My project started with learning how to use EasyEDA and PCB designing. The sh1106 OLED I2C display is connected to pin d4 and d5 which hands I2C management in the microcontroller. Each MX switch is connected to its own gpio port, and ground. the LED is connected to  resistor to make sure the power doesn't spike and the LED burn out. At first when I was wiring, I was using line, however when I added more and more components it got slightly messy so I resorted to net labels. As I went through the process I made some mistakes and had to do some trouble shooting. Overall the schematic design was quite successful once I knew what to do.
 
-### PCB images
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/78e27134-b328-4e57-8541-94cb9fadcfa6" />
+
+### PCB
+I designed the PCB to fit all the components in a nice size, with the keys next to each other, the screen visible at the top and the MCU and LED either side. I made sure to remember to add screw holes that could be used for standoffs/ screws. I did several layouts for the PCB and ended up on one. However once I have built the project I realised the MX switches need to be slightly further apart, it should be the recommended 19.05mm instead of 18mm.
+
 <table>
   <tr>
     <td valign="top"><img width="100%" alt="PCB Layout" src="https://github.com/user-attachments/assets/84f7fa62-bbac-49b8-b46f-18ca4e1d45ff" /></td>
