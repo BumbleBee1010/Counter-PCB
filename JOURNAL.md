@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 1 | 28.2h | 10 |
+| Week 1 | Tier 1 | 29.2h | 10 |
 
 ## Contents
 
@@ -22,7 +22,7 @@
 6. [2026-12-04: # Parts Arriving](#2026-12-04-parts-arriving)
 7. [2026-12-05: # Finished Soldering](#2026-12-05-finished-soldering)
 8. [2026-12-05: # Coding](#2026-12-05-coding)
-9. [2026-12-06: # Finer details](#2026-12-06-finer-details)
+9. [2026-12-06: # Code nice to haves](#2026-12-06-code-nice-to-haves)
 10. [2026-12-06: # Tidying Up](#2026-12-06-tidying-up)
 
 ## Design
@@ -188,11 +188,11 @@ Once I had done that, I realised that one of the keys wasn't registering when I 
 ![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/b0af08b86cd4422709d7fc8fee47107709a3436e19fa6d26e9e441f616f6730b.png)
 *button pressed LED off
 
-### 2026-12-06: # Finer details
+### 2026-12-06: # Code nice to haves
 
-**1.75h**
+**2.75h**
 
-# Finer details
+# Code nice to haves
 When I tried using it, I noticed you could spam the button and it would only register 2 clicks for every 3 approximately. So I wanted to make it spam-able. I first reduced the time sleep so when it ran the while true code it would refresh/ cycle faster. When doing this I also noticed as long as the project had power, it would re write the screen every tens of seconds or so, so I changed that. It turned out too that doing those nice to have changes also made the code shorter by like 5 or so lines,  but that might have been the lines my comments took up ;).
 
 ![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/97b9970c599077898219c42ef2b8da8f13383d9e43854ebf2111c360a6d7e1d6.png)
@@ -205,6 +205,10 @@ When I tried using it, I noticed you could spam the button and it would only reg
 I flashed the code differently onto the c6, i used terminal, specified which port to push/upload the file to and then just uploaded it. It was faster, I just had to put the board into boot mode then push the files. It seemed like a nice way.
 
 ![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/087a129bc2c4a0506358dc5ff1b39532adb710fa7bf54ce99732a463c71f60ab.png)
+*terminal bit for uploading files
+
+![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/41ee3e87401f9dfd5866532b8df3c28c952cecb5b99d93533de17cde3c6af4cd.png)
+*code working with 'spam-able' buttons
 
 ### 2026-12-06: # Tidying Up
 
