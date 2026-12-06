@@ -3,13 +3,14 @@
 Counter PCB is a project that sits on a custom designed PCB. The project involves a Seeed Xiao ESP32 C6 as it's powerhouse, a 1.3 inch I2C OLED sh1106 display, 4 MX switches, a 5mm round LED and a 1k resistor for it. I positioned the components, so that the screen at the top, buttons in a arrow shape and the microcontroller and LED/resistor is 'flanking' them on either side. I am going to try to put all components on pin headers to maximise their reusablility, however I know it is slightly hard to solder LEDs and resistors to pin headers, so I probably will just solder them directly onto the PCB.
 ### My Goal
 My goal for the project is for it to act a counter. The two centre MX switches adjacent to each other will be for + and -  and the right hand side MX switch will be for reset and the left hand side MX switch will be used to change the increment of addition/ subtraction. The counting and outputs will all be displayed on the screen.
-<img width="1025" height="720" alt="image" src="https://github.com/user-attachments/assets/78e27134-b328-4e57-8541-94cb9fadcfa6" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/78e27134-b328-4e57-8541-94cb9fadcfa6" />
 
-### What is its purpose?
-Counter PCB will primarily be used as an electronic counter. However because it is controlled by an ESP32 C6 it could have other uses.
+### What is its purpose and why?
+Counter PCB will primarily be used as an electronic counter. However because it is controlled by an ESP32 C6 it could have other uses, for example playing retro games with wasd style key pad. My Counter PCB projects exists as a electronic version of those tally counters. The use of electronics also adds a certain level of smartness to the idea.
 
-### Why does it exist?
-My Counter PCB projects exists as a electronic version of those tally counters. The use of electronics also adds a certain level of smartness to the idea.
+### Final project
+I build and soldered all the components together on to a PCB manufactured by JLCPCB. I soldered the screen and esp32c6 onto pin headers for ease of removability. In the build, the keys are slightly too close together and rub slightly but it is not an issue. The 4 buttons have a reset, +, -, and toggle function. This mean, when toggle is set to 1, you add or subtract by 1 and when it is either 2,5 or 10 you do the same with that, and the reset button sets the count number back to zero. When a button is pressed, the LED turns off, this is visual feedback of a button press. The screen is mounted on some screw standoffs to help keep it elevated without sagging and putting too much pressure on the pin headers.
+<img width="680" height="784" alt="image" src="https://github.com/user-attachments/assets/c6af54b5-b5c3-4eac-8ac7-44247352aca7" />
 
 ### Wiring
 My project started with learning how to use EasyEDA and PCB designing. The sh1106 OLED I2C display is connected to pin d4 and d5 which hands I2C management in the microcontroller. Each MX switch is connected to its own gpio port, and ground. the LED is connected to  resistor to make sure the power doesn't spike and the LED burn out. At first when I was wiring, I uses actual wires, however when I added more and more components it got slighlty messy so I resorted to net labels.
@@ -26,7 +27,15 @@ As I went through the process I made some mistakes and had to do some trouble sh
 </table>
 
 ### Coding
-I have also done some basic MicroPython code which show where each GPIO pin is connected to and write some basic text to the screen. I did some software logic which configured the button inputs and used the sh1106 driver to be able to display basic text. I used Micro Pico libary on VSCode.
+I have also done some basic MicroPython code which show where each GPIO pin is connected to and write some basic text to the screen. I did some software logic which configured the button inputs and used the sh1106 driver to be able to display basic text. I used Micro Pico libary on VSCode. I did 2 main iterations of code, one first starter code and another iteration which refined the problems and made the read input rate faster. For the files I had to erase the esp32c6 flash using the adafruit webtool and then programmed it with the micropython stuff. When I wanted to upload the code, I just connected the c6 to my computer using the Micro Pico extension in VScode and then uploaded the files with that. I wrote comments in the code file to help explain what each bit does too.
+
+<img width="850" height="560" alt="snipet of code" src="https://github.com/user-attachments/assets/db726a04-4695-4b7a-a808-42b99ee68670" />
+
+
+### Power
+The project is powered through the usb c port on the xiao seed esp32c6 which then in turn powers the rest of the components through its gpio and 3v3 line. Because the project only uses the MCU, a screen, an LED, the power consumption is minimal. I measured it and it was never more than 0.1 watts, but mostly below at ~0.083 watts. This is drawing 5.2 V at 0.016 A. I deem this a low power project.
+<img width="660" height="525" alt="image" src="https://github.com/user-attachments/assets/1284a264-ba4b-473d-9ae3-aa7dd1796716" />
+
 
 ### BOM
 I have also done the pricing for all the components and it totals to within the budget (of $30). However coupons and other discount promotions may lower this more. There are two BOMs one for predicted prices and the new one for once I ordered the parts.
