@@ -10,7 +10,8 @@ Counter PCB will primarily be used as an electronic counter. However because it 
 ### Final project
 I build and soldered all the components together on to a PCB manufactured by JLCPCB. I soldered the screen and esp32c6 onto pin headers for ease of removability. In the build, the keys are slightly too close together and rub slightly but it is not an issue. The 4 buttons have a reset, +, -, and toggle function. This mean, when toggle is set to 1, you add or subtract by 1 and when it is either 2,5 or 10 you do the same with that, and the reset button sets the count number back to zero. When a button is pressed, the LED turns off, this is visual feedback of a button press. The screen is mounted on some screw standoffs to help keep it elevated without sagging and putting too much pressure on the pin headers.
 
-<img width="680" height="784" alt="image" src="https://github.com/user-attachments/assets/c6af54b5-b5c3-4eac-8ac7-44247352aca7" />
+<img width="825" height="975" alt="image" src="https://github.com/user-attachments/assets/86389685-650f-4a61-84ed-77781a23f289" />
+
 
 ### Wiring
 My project started with learning how to use EasyEDA and PCB designing. The sh1106 OLED I2C display is connected to pin d4 and d5 which hands I2C management in the microcontroller. Each MX switch is connected to its own gpio port, and ground. the LED is connected to  resistor to make sure the power doesn't spike and the LED burn out. At first when I was wiring, I was using line, however when I added more and more components it got slightly messy so I resorted to net labels. As I went through the process I made some mistakes and had to do some trouble shooting. Overall the schematic design was quite successful once I knew what to do.
