@@ -10,6 +10,7 @@ Counter PCB will primarily be used as an electronic counter. However because it 
 
 ### Final project
 I build and soldered all the components together on to a PCB manufactured by JLCPCB. I soldered the screen and esp32c6 onto pin headers for ease of removability. In the build, the keys are slightly too close together and rub slightly but it is not an issue. The 4 buttons have a reset, +, -, and toggle function. This mean, when toggle is set to 1, you add or subtract by 1 and when it is either 2,5 or 10 you do the same with that, and the reset button sets the count number back to zero. When a button is pressed, the LED turns off, this is visual feedback of a button press. The screen is mounted on some screw standoffs to help keep it elevated without sagging and putting too much pressure on the pin headers.
+
 <img width="680" height="784" alt="image" src="https://github.com/user-attachments/assets/c6af54b5-b5c3-4eac-8ac7-44247352aca7" />
 
 ### Wiring
@@ -38,7 +39,7 @@ The project is powered through the usb c port on the xiao seed esp32c6 which the
 
 
 ### BOM
-I have also done the pricing for all the components and it totals to within the budget (of $30). However coupons and other discount promotions may lower this more. There are two BOMs one for predicted prices and the new one for once I ordered the parts.
+I have also done the pricing for all the components and it totals to within the budget (of $30). However coupons and other discount promotions may lower this more. There are two BOMs one for predicted prices and the new one for once I ordered the parts. The BOM is based on prices as of December 2026, prices may fluctuate.
 
 
 | Part | What it's for | Qty | Unit | Total | Vendor |
