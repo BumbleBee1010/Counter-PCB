@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 1 | 30.2h | 10 |
+| Week 1 | Tier 1 | 30.45h | 10 |
 
 ## Contents
 
@@ -122,7 +122,7 @@ I added a BOM .csv, showing the component, description, quantity, price per unit
 
 ### 2026-12-04: # Parts Arriving
 
-**2.5h**
+**2.75h**
 
 # Parts Arriving
 I unboxed and unpackaged all the parts and double checked they were the right thing and correct specs, as far as I could tell, and organised them into a box so I could neatly see all the parts.
