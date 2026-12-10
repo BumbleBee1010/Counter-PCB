@@ -6,11 +6,11 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/cmuwuywni0bfy01ospgpmhv95)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> My Counter PCB project uses a  Seeed Xiao ESP32 C6 as it's powerhouse, a 1.3 inch I2C OLED sh1106 display, 4 MX switches, a 5mm round LED and a 1k resistor for it. My goal for the project is for it to be a counter.  The two centre buttons adjacent to each other will be for + and -  and the right hand side button will be for reset and the left hand side button will be used to change the increment of addition/ subtraction.
+> My Counter PCB project uses an esp32c6, 4 MX switches in a wasd shape, a 1.3" oled and an LED for status light. The buttons allow you to count up and down, change the count increment and reset. This project functions using minimal power  (<~0.1 watts).
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 1 | 29.2h | 10 |
+| Week 1 | Tier 1 | 29.7h | 10 |
 
 ## Contents
 
@@ -212,7 +212,7 @@ I flashed the code differently onto the c6, i used terminal, specified which por
 
 ### 2026-12-06: # Tidying Up
 
-**2h**
+**2.5h**
 
 # Tidying Up
 I looked through my GitHub repo and added a description of the final project, images for it and I also noticed that my PCB description stuff had disappeared, so I wrote that too. I uploaded my new code and added a new bom and changed the one in the readme to be the same as the parts I ordered for continuity. I added a little readme in the code file to explain the 'old' files. I wrote about the code I did and explained my iterations.
