@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 1 | 29.7h | 10 |
+| Week 1 | Tier 1 | 30.2h | 10 |
 
 ## Contents
 
@@ -122,7 +122,7 @@ I added a BOM .csv, showing the component, description, quantity, price per unit
 
 ### 2026-12-04: # Parts Arriving
 
-**2h**
+**2.5h**
 
 # Parts Arriving
 I unboxed and unpackaged all the parts and double checked they were the right thing and correct specs, as far as I could tell, and organised them into a box so I could neatly see all the parts.
@@ -133,7 +133,8 @@ I unboxed and unpackaged all the parts and double checked they were the right th
 # Dry Run
 I put each part onto/ into the PCB. I also cut  the female pin headers and snapped the male pin headers to length, then placed them together to simulate how the entire thing would look once soldered. Some of the other components are also slightly close together but I don't think any of them else are rubbing together.
 
-*picture of dry run
+![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/bf94e5b960dea2035a19daffe2fc016b809d2c25846812beeab115fb1466a8ea.png)
+*picture of dry run, the PCB is angled because of the legs of the resistor and led sticking out underneath btw
 
 # Lil' Problems
 When I was snapping the pin headers I thought, you just snap the male pin headers so then I went on to try snap the female pin headers. Unbeknown to me that was not the case, so I have lost a few headers now but not too bad given I have lots to spare. I guess all part of the learning curve. When putting the keycaps onto the MX switches then onto the PCB, I found out that I seated the keys slightly too close to each other, so the keycaps rub against each other slightly when pressing them down. However it is only by like 0.5mm so no the end of the world, I'll probably leave it but I could sand  or file the sides down slightly but at the moment it doesn't seem to be too much of a problem. 
